@@ -7,9 +7,7 @@ import './App.css';
 function App() {
 
   const [data, setData] = useState([]);
-  // const [filteredArr, setFilteredArr] = useState([])
   const [page, setPage] = useState(1);
-
   const itemsPerPage = 10
   const startIdx = (page - 1) * itemsPerPage;
   const endIdx = (startIdx + itemsPerPage) > data.length ? data.length : startIdx + itemsPerPage;
@@ -43,7 +41,7 @@ function App() {
   }
 
   const handlePrevious = () => {
-    setPage(prev => prev + -1)
+    setPage(prev => prev - 1)
   }
 
 
