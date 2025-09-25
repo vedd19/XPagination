@@ -49,14 +49,16 @@ function App() {
   return (
     <div className="App">
       <table className='pagination-data-table'>
-        <tbody>
+        <thead>
           <tr className='table-heading'>
             <th>ID</th>
             <th>Name</th>
             <th>Email</th>
             <th>Role</th>
           </tr>
+        </thead>
 
+        <tbody>
 
           {filteredArr.map((person) => {
             return (<tr>
